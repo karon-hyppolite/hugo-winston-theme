@@ -2,12 +2,6 @@
 
 Hugo Winston is a bold minimal blogging theme.
 
-[Live Demo](https://hugo-winston.netlify.app/) |
-[Zerostatic Themes](https://www.zerostatic.io/)
-
-<a href="https://www.buymeacoffee.com/zerostatic" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
-![Hugo Winston Theme screenshot](https://www.zerostatic.io/theme/hugo-winston/hugo-winston-screenshot.png)
 
 ## Theme features
 
@@ -27,11 +21,11 @@ Hugo Winston is a bold minimal blogging theme.
 # Installation
 ### Install Hugo
 
-To use this theme you will need to have Hugo installed. If you don't already have Hugo installed please follow the official [installation guide](https://gohugo.io/getting-started/installing/)
+To use this theme you will need to have Hugo installed. If you don't already have Hugo installed please follow the official Hugo installation guide
 
 ### Check Hugo version (Hugo 0.51+ Extended is required)
 
-This theme uses [Hugo Pipes](https://gohugo.io/hugo-pipes/scss-sass/) to compile SCSS and minify assets. Please make sure you have the **Hugo Extended** version installed. If you are not using the extended version this theme will not not compile.
+This theme uses Hugo Pipes to compile SCSS and minify assets. Please make sure you have the **Hugo Extended** version installed. If you are not using the extended version this theme will not not compile.
 
 To check your version of Hugo, run:
 
@@ -54,7 +48,7 @@ This will create a fresh Hugo site in the folder `mynewsite`.
 Clone this repo into the themes folder
 ```
 cd mynewsite
-git clone https://github.com/zerostaticthemes/hugo-winston-theme.git themes/hugo-winston-theme
+git clone <repository> themes/hugo-winston-theme
 ```
 
 ### Copy example content
@@ -93,7 +87,7 @@ For local development run Hugo's built-in local server.
 hugo server
 ```
 
-Now enter [`localhost:1313`](http://localhost:1313) in the address bar of your browser.
+Now enter `localhost:1313` in the address bar of your browser.
 
 # Configuration
 
@@ -123,17 +117,17 @@ Add you google analytics ID to the `config.toml`
 
 # Deploying to Netlify
 
-This theme includes a `netlify.toml` which is configured to deploy to Netlify from the `exampleSite` folder. See this discussion on how to deploy your site on Netlify from the `exampleSite` folder - https://discourse.gohugo.io/t/deploy-your-theme-to-netlify/15508
+This theme includes a `netlify.toml` which is configured to deploy to Netlify from the `exampleSite` folder.
 
 Most likely if you are deploying to Netlify and created a new Hugo site or added this theme to an existing Hugo site then you are not deploying from the `exampleSite` directory and you can delete the `netlify.toml` file.
 
 ### Other Hugo Themes by Zerostatic
 
-- [Hugo Whisper](https://github.com/zerostaticthemes/hugo-whisper-theme)
-- [Hugo Serif](https://github.com/zerostaticthemes/hugo-serif-theme)
-- [Hugo Winston](https://github.com/zerostaticthemes/hugo-winston-theme)
-- [Hugo Advance](https://www.zerostatic.io/theme/hugo-advance/)
-- [Hugo Paradigm](https://www.zerostatic.io/theme/hugo-paradigm/)
+- Hugo Whisper
+- Hugo Serif
+- Hugo Winston
+- Hugo Advance
+- Hugo Paradigm
 
 
 🇦🇺 **Made in Australia** by Robert Austin - leave a star mate!
